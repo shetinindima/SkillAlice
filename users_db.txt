@@ -1,0 +1,61 @@
+{
+  "96F48E3F05A620305C86459BB3033C499EF2B5A17FCB9C7152E22F5D94BFCA98": {
+    "tested": true,
+    "level": "B1",
+    "phase": "done",
+    "q_index": 9,
+    "score": 5,
+    "test_words": [
+      [
+        "house",
+        "дом",
+        "A1"
+      ],
+      [
+        "water",
+        "вода",
+        "A1"
+      ],
+      [
+        "journey",
+        "путешествие",
+        "A2"
+      ],
+      [
+        "beautiful",
+        "красивый",
+        "A2"
+      ],
+      [
+        "maintain",
+        "поддерживать",
+        "B1"
+      ],
+      [
+        "suggest",
+        "предлагать",
+        "B1"
+      ],
+      [
+        "phenomenon",
+        "явление",
+        "B2"
+      ],
+      [
+        "ambiguous",
+        "двусмысленный",
+        "B2"
+      ],
+      [
+        "idiosyncrasy",
+        "причуда",
+        "C1"
+      ],
+      [
+        "meticulous",
+        "скрупулёзный",
+        "C1"
+      ]
+    ]
+  }
+}
