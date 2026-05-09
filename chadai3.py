@@ -410,7 +410,7 @@ def alice():
                 f"Вопрос 1 из 10: «{TEST_WORDS[0][0]}»"
             )
 
-        # Тест прерван (пользователь вышел и зашёл снова) → напоминаем вопрос
+
         if state["phase"] == "in_test" and is_new_session:
             q = state["q_index"]
             return make_response(data,
